@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <title>Untitled</title>
+    <link rel="stylesheet" href="./style.css">
+
+  </head>
+    
+  <body>
+  <div class="app">
+  <header class="top">
+    <div class="brand">
+      <div class="title">Viral Glam Doll Prompt Builder</div>
+      <div class="tag">Hot Pink + Lime Edition • Custom boxes per section • 3-Prompt Randomizer</div>
+    </div>
+
+    <div class="controls">
+      <div class="searchWrap">
+        <input id="search" type="text" placeholder="Search sections (expressions, poses, bags, platform, etc.)..." />
+        <div id="sectionCount" class="countPill">0 sections</div>
+      </div>
+
+      <div class="btnRow">
+        <button id="btnBuild" class="btn ghost" type="button">Build (Current)</button>
+        <button id="btnRandom3" class="btn" type="button">Randomize 3 Prompts</button>
+        <button id="btnCopyA" class="btn ghost" type="button">Copy A</button>
+        <button id="btnCopyB" class="btn ghost" type="button">Copy B</button>
+        <button id="btnCopyC" class="btn ghost" type="button">Copy C</button>
+        <button id="btnClear" class="btn danger" type="button">Clear All</button>
+        <button id="btnReset" class="btn ghost" type="button">Reset Defaults</button>
+      </div>
+
+      <div class="btnRow">
+        <button id="presetA" class="btn preset" type="button">Preset A</button>
+        <button id="presetB" class="btn preset" type="button">Preset B</button>
+        <button id="presetC" class="btn preset hot" type="button">Preset C</button>
+      </div>
+    </div>
+  </header>
+
+  <section class="grid">
+    <!-- LEFT -->
+    <div class="panel">
+      <div class="panelHd">
+        <div class="panelTitle">Builder Sections</div>
+        <div class="panelSub">
+          Tap chips to select. <b>Custom boxes are ALWAYS shown</b> under each section (they activate when Custom is selected).
+        </div>
+      </div>
+      <div id="sections" class="sections"></div>
+    </div>
+
+    <!-- RIGHT -->
+    <div class="panel">
+      <div class="panelHd">
+        <div class="panelTitle">Text + Nameplate + Notes</div>
+        <div class="panelSub">These inputs feed the prompt(s).</div>
+      </div>
+
+      <div class="form">
+        <label for="charName">Character name</label>
+        <input id="charName" type="text" placeholder="e.g., Bree" />
+
+        <label for="nameplate">Nameplate necklace text</label>
+        <input id="nameplate" type="text" placeholder="e.g., QUEEN, CEO, DMD" />
+
+        <label for="quoteText">Sticker quote text (optional)</label>
+        <input id="quoteText" type="text" placeholder="e.g., GIRL BYE, CEO MODE, RICH AUNTIE ENERGY" />
+
+        <label for="quoteStyle">Sticker quote style (optional)</label>
+        <input id="quoteStyle" type="text" placeholder="e.g., bubble letters, glitter outline, white cutline" />
+
+        <label for="customColors">Custom color notes</label>
+        <input id="customColors" type="text" placeholder="e.g., hot pink + lime, black + neon, monochrome" />
+
+        <label for="extraNotes">Extra notes</label>
+        <textarea id="extraNotes" rows="3" placeholder="Any extra styling notes..."></textarea>
+      </div>
+
+      <div class="outputs">
+        <div class="outHd">
+          <div class="outTitle">Output A</div>
+          <div class="outSub">Build (Current) writes here, Randomize fills A/B/C.</div>
+        </div>
+        <textarea id="outputA" rows="10"></textarea>
+
+        <div class="outHd">
+          <div class="outTitle">Output B</div>
+        </div>
+        <textarea id="outputB" rows="10"></textarea>
+
+        <div class="outHd">
+          <div class="outTitle">Output C</div>
+        </div>
+        <textarea id="outputC" rows="10"></textarea>
+      </div>
+    </div>
+  </section>
+
+  <div id="toast" class="toast">Saved</div>
+</div>
+    <script  src="./script.js"></script>
+
+  </body>
+  
+</html>
